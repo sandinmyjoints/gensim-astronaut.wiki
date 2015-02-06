@@ -24,7 +24,7 @@
 <td class="left">/login</td>
 <td class="left">no</td>
 <td class="left">auth, then go to dashboard</td>
-<td class="left">[link](<https://projects.invisionapp.com/d/main#/console/2236096/54149889/preview>)</td>
+<td class="left">https://projects.invisionapp.com/d/main#/console/2236096/54149889/preview</td>
 </tr>
 </tbody>
 </table>
