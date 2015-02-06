@@ -68,35 +68,35 @@ time. Feedback welcome!
 
 
 <tr class="tr-odd">
-<td class="left">POST \/resources</td>
+<td class="left">POST //resources</td>
 <td class="left">create</td>
 <td class="left">server: create one</td>
 </tr>
 
 
 <tr class="tr-even">
-<td class="left">GET \/resources/:resource_id</td>
+<td class="left">GET //resources/:resource_id</td>
 <td class="left">show</td>
 <td class="left">view one</td>
 </tr>
 
 
 <tr class="tr-odd">
-<td class="left">GET \/resources/:resource_id/edit</td>
+<td class="left">GET //resources/:resource_id/edit</td>
 <td class="left">edit</td>
 <td class="left">edit one</td>
 </tr>
 
 
 <tr class="tr-even">
-<td class="left">PUT \/resources/:resource_id</td>
+<td class="left">PUT //resources/:resource_id</td>
 <td class="left">update</td>
 <td class="left">server: update one</td>
 </tr>
 
 
 <tr class="tr-odd">
-<td class="left">DELETE  \/resources/:resource_id</td>
+<td class="left">DELETE  //resources/:resource_id</td>
 <td class="left">destroy</td>
 <td class="left">server: delete one</td>
 </tr>
@@ -125,14 +125,14 @@ time. Feedback welcome!
 
 <tbody>
 <tr class="tr-odd">
-<td class="left">\/resources</td>
+<td class="left">//resources</td>
 <td class="left">index</td>
 <td class="left">list (view) many, create</td>
 </tr>
 
 
 <tr class="tr-even">
-<td class="left">\/resources/:resource_id</td>
+<td class="left">//resources/:resource_id</td>
 <td class="left">show</td>
 <td class="left">view one, edit one in place</td>
 </tr>
@@ -317,7 +317,7 @@ time. Feedback welcome!
 
 
 <tr class="tr-even">
-<td class="left">\/account/new</td>
+<td class="left">//account/new</td>
 <td class="left">yes</td>
 <td class="left">go to dashbard</td>
 <td class="left">&#xa0;</td>
@@ -325,7 +325,7 @@ time. Feedback welcome!
 
 
 <tr class="tr-odd">
-<td class="left">\/account/:account_id/user/new</td>
+<td class="left">//account/:account_id/user/new</td>
 <td class="left">no</td>
 <td class="left">creates a user who is associated with an account. how to make it invite-only?</td>
 <td class="left">&#xa0;</td>
@@ -333,7 +333,7 @@ time. Feedback welcome!
 
 
 <tr class="tr-even">
-<td class="left">\/account/:account_id/user/new</td>
+<td class="left">//account/:account_id/user/new</td>
 <td class="left">yes</td>
 <td class="left">go to dashboard</td>
 <td class="left">&#xa0;</td>
@@ -368,13 +368,13 @@ time. Feedback welcome!
 
 <tbody>
 <tr class="tr-odd">
-<td class="left">\/accounts</td>
+<td class="left">//accounts</td>
 <td class="left">&#xa0;</td>
 </tr>
 
 
 <tr class="tr-even">
-<td class="left">\/accounts/:account_id</td>
+<td class="left">//accounts/:account_id</td>
 <td class="left">&#xa0;</td>
 </tr>
 </tbody>
@@ -421,15 +421,15 @@ time. Feedback welcome!
 
 
 <tr class="tr-odd">
-<td class="left">\/password/reset</td>
+<td class="left">//password/reset</td>
 <td class="left">yes</td>
-<td class="left">go to \/password/edit</td>
+<td class="left">go to //password/edit</td>
 <td class="left">&#xa0;</td>
 </tr>
 
 
 <tr class="tr-even">
-<td class="left">\/password/reset/token/:token_id</td>
+<td class="left">//password/reset/token/:token_id</td>
 <td class="left">no</td>
 <td class="left">finish reset flow</td>
 <td class="left"><a href="https://projects.invisionapp.com/d/main#/console/2236096/55687725/preview">link</a></td>
@@ -437,7 +437,7 @@ time. Feedback welcome!
 
 
 <tr class="tr-odd">
-<td class="left">\/password/reset/token/:token_id</td>
+<td class="left">//password/reset/token/:token_id</td>
 <td class="left">yes</td>
 <td class="left">go to /password/edit</td>
 <td class="left">&#xa0;</td>
@@ -496,14 +496,14 @@ time. Feedback welcome!
 
 <tbody>
 <tr class="tr-odd">
-<td class="left">\/projects</td>
+<td class="left">//projects</td>
 <td class="left">view, create</td>
 <td class="left">&#xa0;</td>
 </tr>
 
 
 <tr class="tr-even">
-<td class="left">\/projects/:project_id</td>
+<td class="left">//projects/:project_id</td>
 <td class="left">edit</td>
 <td class="left">&#xa0;</td>
 </tr>
@@ -554,13 +554,13 @@ time. Feedback welcome!
 
 <tbody>
 <tr class="tr-odd">
-<td class="left">\/complaints</td>
+<td class="left">//complaints</td>
 <td class="left"><a href="https://projects.invisionapp.com/d/main#/console/2236096/54558566/preview">link</a></td>
 </tr>
 
 
 <tr class="tr-even">
-<td class="left">\/complaint/:complaint_id</td>
+<td class="left">//complaint/:complaint_id</td>
 <td class="left">&#xa0;</td>
 </tr>
 </tbody>
